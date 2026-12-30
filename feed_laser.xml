@@ -713,6 +713,54 @@ MBT AI-ESTHETICIAN — четырёхволновая лазерная плат�
 <param name="Бонус">Пакет документов 2026 + маркетинговая поддержка</param>
 </offer>
 
+ <!--  ==============================================  -->
+<!--  11. KeyLaser K610  -->
+<!--  ==============================================  -->
+<offer id="1011" available="true">
+  <name>KeyLaser K610 — александритовый лазер Nd:YAG 755/1064 нм для эпиляции и омоложения</name>
+  <vendor>KeyLaser</vendor>
+  <vendorCode>K610</vendorCode>
+  <model>KeyLaser K610</model>
+  <url>https://vesta-sever.ru/keylaser-k610</url>
+  <price>845000</price>
+  <oldprice>930000</oldprice>
+  <currencyId>RUB</currencyId>
+  <categoryId>101</categoryId>
+  <picture>https://optim.tildacdn.com/tild3536-3935-4163-b232-326463613461/-/format/webp/Alexander_laser-KeyL.png.webp</picture>
+  <delivery>true</delivery>
+  <pickup>true</pickup>
+  <store>true</store>
+  <country_of_origin>Китай</country_of_origin>
+  <warranty>P2Y</warranty>
+  <description><![CDATA[
+Профессиональный александритовый лазер KeyLaser K610 с двумя длинами волн 755 нм (александрит) и 1064 нм (Nd:YAG) для лазерной эпиляции всех фототипов (I–VI), омоложения, устранения пигментации, васкулярной терапии и лечения онихомикоза.
+
+Преимущества:
+• 2 длины волны: 755 нм и 1064 нм
+• 6 сменных насадок: 8, 10, 12, 14, 19, 22 мм
+• Немецкое оптоволокно Ø1,5 мм с охлаждением кожи
+• Выходная мощность 4000 Вт, энергия 10–100 Дж
+• Компрессорная система охлаждения
+• TFT-дисплей, управление Finger Switch / Foot Switch
+
+Результат: 80–90% редукции волос за 6–8 сеансов.
+Гарантия до 2 лет, сервис 24/7, обучение с документом (лицензия № Л035-01298-77/02057192).
+  ]]></description>
+  <param name="Тип лазера">Nd:YAG + Александрит</param>
+  <param name="Длина волны">755 / 1064 нм</param>
+  <param name="Размер пятна">8, 10, 12, 14, 19, 22 мм</param>
+  <param name="Энергия">10–100 Дж</param>
+  <param name="Длительность импульса">0.25–100 мс</param>
+  <param name="Выходная мощность">4000 Вт</param>
+  <param name="Частота">1–5 Гц</param>
+  <param name="Охлаждение">Компрессорное</param>
+  <param name="Манипула">Волоконная, Германия, Ø1.5 мм</param>
+  <param name="Управление">Finger Switch + Foot Switch</param>
+  <param name="Питание">AC 220 В / 50 Гц</param>
+  <param name="Гарантия">до 24 мес.</param>
+  <param name="Сертификаты">CE, FDA, EAC</param>
+</offer>
+     
     </offers>
   </shop>
 </yml_catalog>
