@@ -14,6 +14,7 @@
       <category id="1">Косметологическое оборудование</category>
       <category id="2" parentId="1">Диодные лазеры для эпиляции</category>
       <category id="3" parentId="1">Косметологические платформы</category>
+      <category id="4" parentId="1">Александритовые и Nd:YAG лазеры</category>
     </categories>
 
     <delivery-options>
@@ -717,9 +718,9 @@ MBT AI-ESTHETICIAN — четырёхволновая лазерная плат�
 <param name="Бонус">Пакет документов 2026 + маркетинговая поддержка</param>
 </offer>
 
- <!--  ==============================================  -->
-<!--  11. KeyLaser K610  -->
-<!--  ==============================================  -->
+ <!-- ============================================== -->
+<!-- 11. KeyLaser K610 -->
+<!-- ============================================== -->
 <offer id="1011" available="true">
   <name>KeyLaser K610 — александритовый лазер Nd:YAG 755/1064 нм для эпиляции и омоложения</name>
   <vendor>KeyLaser</vendor>
@@ -728,16 +729,15 @@ MBT AI-ESTHETICIAN — четырёхволновая лазерная плат�
   <url>https://vesta-sever.ru/keylaser-k610</url>
   <price>845000</price>
   <oldprice>930000</oldprice>
-  <currencyId>RUB</currencyId>
-  <categoryId>101</categoryId>
+  <currencyId>RUR</currencyId>
+  <categoryId>4</categoryId>
   <picture>https://optim.tildacdn.com/tild3536-3935-4163-b232-326463613461/-/format/webp/Alexander_laser-KeyL.png</picture>
   <picture>https://optim.tildacdn.com/tila3261-3735-4031-b532-306630656464/-/format/webp/KeyLaser_K610.png</picture>
-  <delivery>true</delivery>
-  <pickup>true</pickup>
   <store>true</store>
-  <country_of_origin>Китай</country_of_origin>
-  <warranty>P2Y</warranty>
-  <description><![CDATA[
+  <pickup>true</pickup>
+  <delivery>true</delivery>
+  <description>
+    <![CDATA[
 Профессиональный александритовый лазер KeyLaser K610 с двумя длинами волн 755 нм (александрит) и 1064 нм (Nd:YAG) для лазерной эпиляции всех фототипов (I–VI), омоложения, устранения пигментации, васкулярной терапии и лечения онихомикоза.
 
 Преимущества:
@@ -749,23 +749,51 @@ MBT AI-ESTHETICIAN — четырёхволновая лазерная плат�
 • TFT-дисплей, управление Finger Switch / Foot Switch
 
 Результат: 80–90% редукции волос за 6–8 сеансов.
-Гарантия до 2 лет, сервис 24/7, обучение с документом (лицензия № Л035-01298-77/02057192).
-  ]]></description>
-  <param name="Тип лазера">Nd:YAG + Александрит</param>
-  <param name="Длина волны">755 / 1064 нм</param>
-  <param name="Размер пятна">8, 10, 12, 14, 19, 22 мм</param>
-  <param name="Энергия">10–100 Дж</param>
-  <param name="Длительность импульса">0.25–100 мс</param>
-  <param name="Выходная мощность">4000 Вт</param>
-  <param name="Частота">1–5 Гц</param>
+
+БОНУС при покупке — ПАКЕТ ДОКУМЕНТОВ 2026:
+✓ Договор на оказание косметологических услуг (ГК РФ, Закон о защите прав потребителей)
+✓ Информированное добровольное согласие (ФЗ-323)
+✓ Согласие на обработку персональных данных (ФЗ-152)
+✓ СанПиН для салонов красоты 2024–2026 + контрольный чек-лист
+✓ Пакет «Уголок потребителя +» для Роспотребнадзора
+✓ Инструкции по заполнению обязательных журналов
+
+Маркетинговая поддержка:
+✓ Бизнес-план на 2026 год с расчётом окупаемости
+✓ Бизнес-план для социального контракта
+✓ Стратегия привлечения первых 100 клиентов за 3 месяца
+✓ Контент-планы, 30 готовых постов по эпиляции, 90 постов для косметолога
+✓ 6 дизайнерских плакатов для оформления студии
+✓ Пособие по оформлению Instagram и руководство «Прокачай СТОРИС»
+
+Гарантия до 2 лет, сервис 24/7. Профессиональное обучение с лицензией № Л035-01298-77/02057192.
+Гарантийное и сервисное обслуживание в аффилированном сервисном центре.
+Официальный представитель KeyLaser в России — ООО «Веста-Север».
+    ]]>
+  </description>
+  <sales_notes>Гарантия до 2 лет, обучение и пакет документов 2026 в подарок</sales_notes>
+  <manufacturer_warranty>true</manufacturer_warranty>
+  <country_of_origin>Китай</country_of_origin>
+  <param name="Тип аппарата">Александритовый + Nd:YAG лазер</param>
+  <param name="Бренд">KeyLaser</param>
+  <param name="Модель">K610</param>
+  <param name="Длины волн">755 нм + 1064 нм</param>
+  <param name="Размеры пятна" unit="мм">8, 10, 12, 14, 19, 22</param>
+  <param name="Энергия" unit="Дж">10–100</param>
+  <param name="Длительность импульса" unit="мс">0,25–100</param>
+  <param name="Выходная мощность" unit="Вт">4000</param>
+  <param name="Частота" unit="Гц">1–5</param>
   <param name="Охлаждение">Компрессорное</param>
-  <param name="Манипула">Волоконная, Германия, Ø1.5 мм</param>
+  <param name="Манипула">Волоконная, Германия, Ø1,5 мм</param>
   <param name="Управление">Finger Switch + Foot Switch</param>
   <param name="Питание">AC 220 В / 50 Гц</param>
-  <param name="Гарантия">до 24 мес.</param>
   <param name="Сертификаты">CE, FDA, EAC</param>
+  <param name="Гарантия">до 2 лет</param>
+  <param name="Обучение">Лицензия № Л035-01298-77/02057192</param>
+  <param name="Дистрибьютор">ООО «Веста-Север»</param>
+  <param name="Бонус">Пакет документов 2026 + маркетинговая поддержка</param>
 </offer>
-     
+      
     </offers>
   </shop>
 </yml_catalog>
